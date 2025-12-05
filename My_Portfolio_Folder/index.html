@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Section  -->
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#" class="brand">Dayaan<span>•</span></a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#sevices" class="nav-link ">Services</a></li>
+                    <li><a href="#projects" class="nav-link ">Projects</a></li>
+                    <li><a href="#about" class="nav-link ">About</a></li>
+                    <li><a href="#contact" class="nav-link ">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toogle" aria-label="Toogle menu">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section  -->
+     <main>
+       <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="--bg: linear-gradient(120deg,#0f172a, #0ea5a3);">
+                <div class="slide-inner container">
+              <h1>Elegant UI &amp; Clean Frontend</h1>
+              <p>I build responsive, accessible websites with delightful micro-interactions.</p>
+              <a href="#project" class="btn">View Project</a>
+            </div>
+            <div class="image-site">
+                <!-- <img src="Dani.jpeg" alt=""> -->
+            </div>
+            </div>
+            <div class="slide" style="--bg: linear-gradient(120deg, #1e293b,#7c3aed);">
+             <div class="slide-inner container">
+                <h1>Animations That Don't Distract</h1>
+                <p>Smooth Animated Hero, card reveals and subtle hover effect for a professional fell.</p>
+                <a class="btn" href="#services">My Services</a>
+             </div>
+              <div class="image-site">
+                <!-- <img src="Dani.jpeg" alt=""> -->
+            </div>
+            </div>
+            <div class="slide" style="--bg: linear-gradient(120deg, #08112b, #ef4444);">
+                <div class="slide-inner container">
+                    <h1>Real Projects, Real Skills</h1>
+                    <p>HTML/CSS/JS, PHP apps and more - created with modern responsive techniques.</p>
+                    <a class="btn" href="#contact">Let's talk</a>
+                </div>
+                 <div class="image-site">
+                <!-- <img src="Dani.jpeg" alt=""> -->
+            </div>
+            </div>
+            <button class="slider-prev" aria-label="Previous-slide"><</button>
+            <button class="slider-next" aria-label="Next-slide">></button>
+            <div class="slider-dots" role="tablist"></div>
+        </div>
+       </section>
+     
+
+     <!-- Services Section  -->
+
+     <section id="services" class="service container">
+        <h2 class="section-title">Services</h2>
+        <p class="section-sub">Main Skills and what I Deliver</p>
+        <div class="cards">
+            <article class="card">
+                <h3>Frontend Development</h3>
+                <p>HTML, CSS, JavaScript - responsive, sementice markup and modern patterns.</p>
+                    <ul class="skills">
+                        <li>Responsive Layouts</li>
+                        <li>Performance Optimization</li>
+                        <li>Accessibility</li>
+                    </ul>
+            </article>
+
+            <article class="card">
+                <h3>UI Animations</h3>
+                <p>Subtle micro-interaction and hero animations that enhance UX.</p>
+                <ul class="skills">
+                    <li>CSS Animations</li>
+                    <li>JS-Driven Transitions</li>
+                    <li>Interaction Design</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <h3>PHP &amp; Backend</h3>
+                <p>server side forms, authentication and simple CRUD portals using PHP.</p>
+                <ul class="skills">
+                    <li>PHP & MySQL</li>
+                    <li>Secure Forms</li>
+                    <li>Project Deployment</li>
+                </ul>
+            </article>
+        </div>
+     </section>
+
+     <!-- My Basic Projects -->
+      <section id="projects" class="projects container">
+       <h2 class="section-title">Selected Projects</h2>
+       <p class="section-sub">A few examples of my recent work</p>
+       <div class="project-grid">
+        <a href="#" class="project-card">
+            <div class="project-thumb">HTML/CSS/JS</div>
+            <div class="project-body">
+                <h3>Home Appliances Store</h3>
+                <p>A beautiful product landing & catalog built with HTML,CSS & JS.</p>
+            </div>
+        </a>
+
+        <a href="#" class="project-card">
+            <div class="project-thumb">E-Commerce</div>
+            <div class="project-body">
+                <h3>Furniture website</h3>
+                <p>Responsive Furniture Shop UI with Product Gallery and Filters.</p>
+            </div>
+        </a>
+
+        <a href="#" class="project-card">
+           <div class="project-thumb">PHP App</div> 
+           <div class="project-body">
+            <h3>Student Attendance Portal</h3>
+            <p>PHP-based attendance portal with CRUD operations and reports.</p>
+           </div>
+        </a>
+       </div>
+      </section>
+ 
+      <!-- About Section  -->
+
+      <section id="about" class="about container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+            <div>
+                <p>Hello - I'm Dayaan, a frontend focused developer who loves clean design and usable interfaces. I teach and build projects for students and small businesses.</p>
+                <ul>
+                    <li>Experience with HTML/CSS/JS & PHP</li>
+                    <li>Teaching Background - explains concepts clearly</li>
+                    <li>Attention to detail & testing on multiple devices</li>
+                </ul>
+            </div>
+            <div class="about-card">
+                <h3>Quick Facts</h3>
+                <p>Available for Freelance & internship work. Based in Pakistan</p>
+                <a href="#" class="btn">Hire Me</a>
+            </div>
+        </div>
+      </section>
+
+      <!-- Contact Section  -->
+
+      <section id="contact" class="contact container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-sub">Get in Touch</p>
+        <form action="index.html" class="contact-form" onsubmit="event.preventDefault(); alert('Form Submitted(demo)');">
+
+            <div class="form-row">
+                <input type="text" name="name" placeholder="Enter Your Name Here...." required>
+                <input type="email" name="email" placeholder="Enter Your Email Here...." required>
+            </div>
+            <textarea name="message" placeholder="Drop Your Message Here..."></textarea>
+            <div class="form-row">
+                <button class="btn" type="submit"> Send Message</button>
+            </div>
+        </form>
+      </section>
+</main>
+
+<footer class="site-footer">
+<div class="container footer-inner">
+    <div>
+        <h4>Dayaan<span>•</span></h4>
+        <p>Frontend Developer • Teacher • Problem-solver</p>
+    </div>
+    <div class="footer-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">Github</a>
+        <a href="#">Email</a>
+    </div>
+</div>
+<div class="copy">© 2025 Dayaan • All Rights Reserved.</div>
+</footer>
+<script src="JS/MyJS.js"></script>
+</body>
+</html>
